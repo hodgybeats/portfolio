@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ron Sarceno | Systems Admin, IT Support &amp; Network Services Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #090d16;
+      color: #e2e8f0;
+    }
+    .grid-bg {
+      background-image: radial-gradient(rgba(56, 189, 248, 0.12) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-sky-500/30 selection:text-sky-200 overflow-x-hidden">
+
+  <!-- Sticky Top Navigation Header -->
+  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-[#090d16]/90 backdrop-blur-md">
+    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="font-mono text-sm font-bold tracking-wider text-slate-100 hover:text-sky-400 transition">
+        RON<span class="text-sky-400">.</span>SARCENO
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-400">
+        <a href="#about" class="hover:text-sky-400 transition"><span class="font-mono text-xs text-sky-400 mr-1">01.</span>About</a>
+        <a href="#skills" class="hover:text-sky-400 transition"><span class="font-mono text-xs text-sky-400 mr-1">02.</span>Skills</a>
+        <a href="#experience" class="hover:text-sky-400 transition"><span class="font-mono text-xs text-sky-400 mr-1">03.</span>Experience</a>
+        <a href="#projects" class="hover:text-sky-400 transition"><span class="font-mono text-xs text-sky-400 mr-1">04.</span>Projects</a>
+        <a href="#contact" class="hover:text-sky-400 transition"><span class="font-mono text-xs text-sky-400 mr-1">05.</span>Contact</a>
+      </nav>
+
+      <!-- Mobile Hamburger Toggle Button -->
+      <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" class="md:hidden p-3 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/70 transition">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Responsive Mobile Menu -->
+    <nav id="mobile-menu" class="hidden md:hidden border-t border-slate-800 bg-[#0b1120] px-6 py-4 space-y-2 text-sm font-medium text-slate-300">
+      <a href="#about" class="block py-2 hover:text-sky-400 transition"><span class="font-mono text-xs text-sky-400 mr-2">01.</span>About</a>
+      <a href="#skills" class="block py-2 hover:text-sky-400 transition"><span class="font-mono text-xs text-sky-400 mr-2">02.</span>Skills</a>
+      <a href="#experience" class="block py-2 hover:text-sky-400 transition"><span class="font-mono text-xs text-sky-400 mr-2">03.</span>Experience</a>
+      <a href="#projects" class="block py-2 hover:text-sky-400 transition"><span class="font-mono text-xs text-sky-400 mr-2">04.</span>Projects</a>
+      <a href="#contact" class="block py-2 hover:text-sky-400 transition"><span class="font-mono text-xs text-sky-400 mr-2">05.</span>Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative grid-bg border-b border-slate-800/80">
+    <div class="max-w-5xl mx-auto px-6 py-24 md:py-32">
+      <!-- Status Badge -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/25 text-sky-400 font-mono text-xs font-medium mb-6">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        Computer Systems Technology Student
+      </div>
+
+      <!-- Large Bold Heading -->
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white mb-4">
+        Ron Sarceno
+      </h1>
+
+      <!-- Subtitle in Monospace Sky-400 -->
+      <p class="font-mono text-base sm:text-xl text-sky-400 font-semibold mb-6">
+        System Admin &bull; IT Support &bull; Network Services
+      </p>
+
+      <!-- Intro Paragraph -->
+      <p class="max-w-2xl text-slate-300 text-base sm:text-lg leading-relaxed mb-8">
+        Hey, I am an upcoming Computer Systems Technology grad who likes figuring out how things work and building software people actually use. Feel free to check out the web apps I've been making. Always curious, always learning.
+      </p>
+
+      <!-- Primary CTA & Location Badge -->
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm transition shadow-lg shadow-sky-500/20">
+          Explore Projects
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </a>
+
+        <div class="inline-flex items-center gap-2 px-4 py-3.5 rounded-lg bg-slate-900/90 border border-slate-800 text-slate-300 text-sm font-mono">
+          <svg class="w-4 h-4 text-sky-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z" />
+            <circle cx="12" cy="11" r="2.5" />
+          </svg>
+          Saskatoon, SK
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="max-w-5xl mx-auto px-6 divide-y divide-slate-800/80">
+
+    <!-- 01 // ABOUT ME -->
+    <section id="about" class="py-20">
+      <h2 class="font-mono text-2xl sm:text-3xl font-bold tracking-tight text-white mb-8">
+        <span class="text-sky-400">01 //</span> ABOUT ME
+      </h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 items-start">
+        <!-- 2/3 Width Narrative -->
+        <div class="lg:col-span-2 space-y-5 text-slate-300 leading-relaxed text-[15.5px]">
+          <p>
+            My interest in computers started around age 10, when playing video games sparked my curiosity about how software and systems work behind the scenes. Working as a Technical Support Consultant for Rogers validated why I want a career in IT. Diagnosing modem, router, and connectivity issues to take a stressful problem off a customer's plate is genuinely rewarding.
+          </p>
+          <p>
+            I am now in my final year at Saskatchewan Polytechnic, finishing my Computer Systems Technology diploma, where I work hands-on with Windows Server, Active Directory, DNS/DHCP, networking, and databases. My strongest skill is systematic troubleshooting—whether I am isolating a dropped connection on a live support call or debugging database workflows for Saskatchewan Polytechnic’s reusable container tracking system. I take pride in translating technical fixes into plain, step-by-step guidance so users stay productive without frustration.
+          </p>
+          <p>
+            After finishing my diploma, I plan to pursue roles as a systems administrator, systems analyst, IT support specialist, or systems networking technician. To me, success means keeping everyday networks and systems reliable, solving real operational tech issues for users like network problems, slow workstations, or hardware or software glitches, and eventually mentoring newer IT students along the way.
+          </p>
+        </div>
+
+        <!-- 1/3 Width Quick Profile Info Card -->
+        <aside class="rounded-xl bg-slate-900/70 border border-slate-800 p-6 space-y-5">
+          <div>
+            <p class="font-mono text-xs uppercase tracking-wider text-sky-400 mb-1">Location</p>
+            <p class="text-slate-100 font-medium text-sm">Saskatoon, SK</p>
+          </div>
+          <div class="border-t border-slate-800 pt-4">
+            <p class="font-mono text-xs uppercase tracking-wider text-sky-400 mb-1">Education</p>
+            <p class="text-slate-100 font-medium text-sm">Computer Systems Technology &bull; Saskatchewan Polytechnic</p>
+          </div>
+          <div class="border-t border-slate-800 pt-4">
+            <p class="font-mono text-xs uppercase tracking-wider text-sky-400 mb-1">Career Goal</p>
+            <p class="text-slate-100 font-medium text-sm">Systems Administrator &bull; IT Support &bull; Systems Networking Tech</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 02 // SKILLS (Proven Skill + Task + Method + Result Structure) -->
+    <section id="skills" class="py-20">
+      <h2 class="font-mono text-2xl sm:text-3xl font-bold tracking-tight text-white mb-8">
+        <span class="text-sky-400">02 //</span> SKILLS
+      </h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Technical Skills Card -->
+        <div class="rounded-xl bg-slate-900/75 border border-slate-800 p-6 sm:p-7">
+          <div class="flex items-center gap-3 pb-4 mb-6 border-b border-slate-800">
+            <span class="w-3 h-3 rounded-full bg-sky-400 shrink-0"></span>
+            <h3 class="font-mono text-base font-bold uppercase tracking-wider text-white">Technical Skills</h3>
+          </div>
+
+          <ul class="space-y-6 text-sm text-slate-300 leading-relaxed">
+            <li class="border-l-2 border-sky-500/40 pl-4">
+              <p class="font-semibold text-white mb-1">Windows Server &amp; Active Directory Administration</p>
+              <p>
+                Provision and manage domain users, organizational units, security groups, and Group Policy Objects in Windows Server lab environments—ensuring consistent workstation permissions and reliable authentication across client machines.
+              </p>
+            </li>
+
+            <li class="border-l-2 border-sky-500/40 pl-4">
+              <p class="font-semibold text-white mb-1">Network Services &amp; Connectivity Diagnostics</p>
+              <p>
+                Configure DNS and DHCP scopes and isolate TCP/IP, modem, and router faults using step-by-step signal and gateway checks—restoring stable internet and local network connectivity for residential customers and lab setups.
+              </p>
+            </li>
+
+            <li class="border-l-2 border-sky-500/40 pl-4">
+              <p class="font-semibold text-white mb-1">Full-Stack Web &amp; Database Development</p>
+              <p>
+                Build data-driven web apps using JavaScript, TypeScript, React, Next.js, Node.js, Express, MySQL, and Supabase—implementing server-side validation and clean CRUD workflows that prevent invalid records and streamline staff reporting.
+              </p>
+            </li>
+
+            <li class="border-l-2 border-sky-500/40 pl-4">
+              <p class="font-semibold text-white mb-1">Mobile Application Development &amp; Local Persistence</p>
+              <p>
+                Develop native Android applications in Java with SQLite databases, RecyclerView/CardView layouts, and scheduled AlarmManager alerts—delivering offline schedule tracking and reliable 10-minute class reminders.
+              </p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Professional Skills Card -->
+        <div class="rounded-xl bg-slate-900/75 border border-slate-800 p-6 sm:p-7">
+          <div class="flex items-center gap-3 pb-4 mb-6 border-b border-slate-800">
+            <span class="w-3 h-3 rounded-full bg-emerald-400 shrink-0"></span>
+            <h3 class="font-mono text-base font-bold uppercase tracking-wider text-white">Professional Skills</h3>
+          </div>
+
+          <ul class="space-y-6 text-sm text-slate-300 leading-relaxed">
+            <li class="border-l-2 border-emerald-500/40 pl-4">
+              <p class="font-semibold text-white mb-1">Systematic Root-Cause Troubleshooting</p>
+              <p>
+                Break complex hardware, network, and software bugs down into testable layers—from isolating dropped residential connections on Rogers support calls to resolving AlarmManager trigger math and future-date input bugs.
+              </p>
+            </li>
+
+            <li class="border-l-2 border-emerald-500/40 pl-4">
+              <p class="font-semibold text-white mb-1">Plain-Language User Guidance</p>
+              <p>
+                Translate technical diagnostics and configuration steps into clear, jargon-free instructions—helping non-technical customers and staff resolve issues quickly without frustration or repeat calls.
+              </p>
+            </li>
+
+            <li class="border-l-2 border-emerald-500/40 pl-4">
+              <p class="font-semibold text-white mb-1">Client &amp; Team Collaboration</p>
+              <p>
+                Gather functional requirements directly from stakeholders like Saskatchewan Polytechnic's Hospitality Services Manager and coordinate feature branches in GitHub and Bitbucket—keeping paired and four-person builds conflict-free.
+              </p>
+            </li>
+
+            <li class="border-l-2 border-emerald-500/40 pl-4">
+              <p class="font-semibold text-white mb-1">Technical Documentation &amp; Verification</p>
+              <p>
+                Author structured setup guides, test plans, and walkthrough records while verifying every feature against edge cases—ensuring applications are reproducible, maintainable, and ready for deployment.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 // EXPERIENCE & EDUCATION -->
+    <section id="experience" class="py-20">
+      <h2 class="font-mono text-2xl sm:text-3xl font-bold tracking-tight text-white mb-8">
+        <span class="text-sky-400">03 //</span> EXPERIENCE &amp; EDUCATION
+      </h2>
+
+      <div class="space-y-6">
+        <!-- Work Experience Card -->
+        <div class="rounded-xl bg-slate-900/75 border border-slate-800 p-6 sm:p-7">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-emerald-400">Work Experience</span>
+              <h3 class="text-lg sm:text-xl font-bold text-white mt-0.5">Technical Support Consultant &mdash; Rogers</h3>
+            </div>
+            <span class="font-mono text-xs text-slate-300 bg-slate-800/90 border border-slate-700/70 px-3 py-1.5 rounded-md self-start sm:self-center">
+              Saskatoon, SK
+            </span>
+          </div>
+          <ul class="space-y-2.5 text-slate-300 text-sm leading-relaxed list-disc list-inside marker:text-emerald-400">
+            <li>Diagnosed residential modem, router, Wi-Fi, and gateway connectivity faults on live customer support calls using structured isolation steps.</li>
+            <li>Guided users through hardware resets, network configuration checks, and device reconnection in plain, easy-to-follow language to minimize downtime.</li>
+            <li>Documented troubleshooting steps, signal diagnostics, and escalation details accurately in support tickets to support first-call resolution.</li>
+          </ul>
+        </div>
+
+        <!-- Technical Education Card -->
+        <div class="rounded-xl bg-slate-900/75 border border-slate-800 p-6 sm:p-7">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-sky-400">Technical Education</span>
+              <h3 class="text-lg sm:text-xl font-bold text-white mt-0.5">Computer Systems Technology Diploma &mdash; Saskatchewan Polytechnic</h3>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 self-start sm:self-center">
+              <span class="font-mono text-xs text-sky-300 bg-sky-500/10 border border-sky-500/25 px-3 py-1.5 rounded-md">
+                Aug 2026 &ndash; Jun 2027 (Expected)
+              </span>
+              <span class="font-mono text-xs text-slate-300 bg-slate-800/90 border border-slate-700/70 px-3 py-1.5 rounded-md">
+                Saskatoon, SK
+              </span>
+            </div>
+          </div>
+          <ul class="space-y-2.5 text-slate-300 text-sm leading-relaxed list-disc list-inside marker:text-sky-400">
+            <li>Hands-on lab administration with Windows Server, Active Directory, Group Policy, DNS/DHCP, and TCP/IP network configuration.</li>
+            <li>Designed and implemented relational databases (MySQL, SQLite, PostgreSQL/Supabase) alongside full-stack web and Android applications.</li>
+            <li>Collaborating on an industry client capstone tracking reusable food containers for Saskatchewan Polytechnic's Hospitality Services department.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 // PROJECTS -->
+    <section id="projects" class="py-20">
+      <h2 class="font-mono text-2xl sm:text-3xl font-bold tracking-tight text-white mb-10">
+        <span class="text-sky-400">04 //</span> PROJECTS
+      </h2>
+
+      <div class="space-y-8">
+
+        <!-- Project 01 -->
+        <article class="rounded-xl bg-slate-900/75 border border-slate-800 overflow-hidden">
+          <div class="p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-5">
+              <div>
+                <p class="font-mono text-xs uppercase tracking-wider text-sky-400 mb-1">Project 01 &bull; Mobile App</p>
+                <h3 class="text-xl sm:text-2xl font-bold text-white">Class Schedule Manager</h3>
+              </div>
+
+              <a href="https://github.com/hodgybeats/Course-Schedule-Manager" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-mono font-medium transition self-start sm:self-center">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+                GitHub Repository
+              </a>
+            </div>
+
+            <!-- Project 01 Tabs -->
+            <div class="flex flex-wrap border-b border-slate-800 mb-5 gap-1 sm:gap-2" role="tablist">
+              <button type="button" onclick="switchTab('p1', 'why')" id="p1-tab-why" role="tab" aria-selected="true"
+                      class="px-3.5 sm:px-4 py-3 text-xs sm:text-sm font-mono font-semibold border-b-2 border-sky-400 text-sky-400 transition">
+                What &amp; Why It Matters
+              </button>
+              <button type="button" onclick="switchTab('p1', 'how')" id="p1-tab-how" role="tab" aria-selected="false"
+                      class="px-3.5 sm:px-4 py-3 text-xs sm:text-sm font-mono font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 transition">
+                Process &amp; Implementation
+              </button>
+              <button type="button" onclick="switchTab('p1', 'evidence')" id="p1-tab-evidence" role="tab" aria-selected="false"
+                      class="px-3.5 sm:px-4 py-3 text-xs sm:text-sm font-mono font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 transition">
+                Evidence <span class="ml-1 text-[11px] px-1.5 py-0.5 rounded bg-slate-800 text-slate-300">3</span>
+              </button>
+            </div>
+
+            <!-- Project 01 Panels -->
+            <div id="p1-panel-why" role="tabpanel" class="text-slate-300 text-sm sm:text-[15px] leading-relaxed">
+              <p>
+                A mobile application that tracks weekly course schedules for students. Users are able to add, edit, and delete course info that includes course name, instructor, classroom, class times, and choose the day of the week. The app visually indicates whether a class is upcoming, in progress, or already completed. It features auto notifications 10 minutes before a class begins so students can manage their time and attendance. The main purpose of this app is to help students organize and manage their weekly class schedules.
+              </p>
+            </div>
+
+            <div id="p1-panel-how" role="tabpanel" class="hidden text-slate-300 text-sm sm:text-[15px] leading-relaxed">
+              <p>
+                I structured an SQLite course table with full add, edit, and delete buttons, paired with a weekday filter dropdown and a RecyclerView populated with CardView layouts. This was the first time I used AlarmManager, and I was having trouble getting it to work at first because the notification would not go off at the exact time. I managed to resolve the issue by double-checking my trigger timestamp math and verifying the alarm and notification settings on the emulator so the alert fired ten minutes before a class starts. I completed this project by testing all components in the app (add, edit, delete, AlarmManager) to make sure they worked as they should, and added final project documentation to show how everything functioned.
+              </p>
+            </div>
+
+            <div id="p1-panel-evidence" role="tabpanel" class="hidden">
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <!-- Screenshot 1 -->
+                <button type="button"
+                        onclick="openLightbox('images/sched-manager-1.png', 'Class Schedule Manager — Main Schedule & Add Course Flow', 'Main weekday filter view and Add Course form with time-picker controls.')"
+                        class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
+                  <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
+                    <img src="images/sched-manager-1.png"
+                         alt="Main Schedule & Add Course Flow"
+                         onerror="handleImgError(this, 'images/sched-manager-1.png', 'Main Schedule & Add Course Flow')"
+                         class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+                    <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
+                      Click to enlarge
+                    </span>
+                  </div>
+                  <div class="p-3.5">
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Main Schedule &amp; Add Course Flow</p>
+                    <p class="text-xs text-slate-400 mt-1">Weekday filter dropdown and Add Course form with time pickers.</p>
+                  </div>
+                </button>
+
+                <!-- Screenshot 2 -->
+                <button type="button"
+                        onclick="openLightbox('images/sched-manager-2.png', 'Class Schedule Manager — Edit & Delete CRUD Operations', 'Updating stored SQLite course records and removing entries from the RecyclerView list.')"
+                        class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
+                  <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
+                    <img src="images/sched-manager-2.png"
+                         alt="Edit & Delete CRUD Operations"
+                         onerror="handleImgError(this, 'images/sched-manager-2.png', 'Edit & Delete CRUD Operations')"
+                         class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+                    <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
+                      Click to enlarge
+                    </span>
+                  </div>
+                  <div class="p-3.5">
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Edit &amp; Delete CRUD Operations</p>
+                    <p class="text-xs text-slate-400 mt-1">Modifying existing SQLite course records and deleting entries cleanly.</p>
+                  </div>
+                </button>
+
+                <!-- Screenshot 3 -->
+                <button type="button"
+                        onclick="openLightbox('images/sched-manager-3.png', 'Class Schedule Manager — Live Status Colors & 10-Minute Alerts', 'Color-coded status cards (Red finished, Green active, Blue upcoming) and AlarmManager notification showing Room 242c.')"
+                        class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
+                  <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
+                    <img src="images/sched-manager-3.png"
+                         alt="Live Status Colors & 10-Minute Alerts"
+                         onerror="handleImgError(this, 'images/sched-manager-3.png', 'Live Status Colors & 10-Minute Alerts')"
+                         class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+                    <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
+                      Click to enlarge
+                    </span>
+                  </div>
+                  <div class="p-3.5">
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Live Status Colors &amp; 10-Minute Alerts</p>
+                    <p class="text-xs text-slate-400 mt-1">Color-coded course cards and 10-minute pre-class notification banner.</p>
+                  </div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Technologies -->
+            <div class="mt-6 pt-5 border-t border-slate-800/80 flex flex-wrap items-center gap-2">
+              <span class="font-mono text-xs text-slate-400 mr-1">Technologies:</span>
+              <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/20 text-sky-300 font-mono text-xs">Android Studio</span>
+              <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/20 text-sky-300 font-mono text-xs">SQLite</span>
+              <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/20 text-sky-300 font-mono text-xs">Java</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 02 -->
+        <article class="rounded-xl bg-slate-900/75 border border-slate-800 overflow-hidden">
+          <div class="p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-5">
+              <div>
+                <p class="font-mono text-xs uppercase tracking-wider text-sky-400 mb-1">Project 02 &bull; Web Application</p>
+                <h3 class="text-xl sm:text-2xl font-bold text-white">Coffee Shop Order Hub (Customer Reviews Module)</h3>
+              </div>
+
+              <a href="https://github.com/hodgybeats/Coffee-Shop-Web-App" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-mono font-medium transition self-start sm:self-center">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+                GitHub Repository
+              </a>
+            </div>
+
+            <!-- Project 02 Tabs -->
+            <div class="flex flex-wrap border-b border-slate-800 mb-5 gap-1 sm:gap-2" role="tablist">
+              <button type="button" onclick="switchTab('p2', 'why')" id="p2-tab-why" role="tab" aria-selected="true"
+                      class="px-3.5 sm:px-4 py-3 text-xs sm:text-sm font-mono font-semibold border-b-2 border-sky-400 text-sky-400 transition">
+                What &amp; Why It Matters
+              </button>
+              <button type="button" onclick="switchTab('p2', 'how')" id="p2-tab-how" role="tab" aria-selected="false"
+                      class="px-3.5 sm:px-4 py-3 text-xs sm:text-sm font-mono font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 transition">
+                Process &amp; Implementation
+              </button>
+              <button type="button" onclick="switchTab('p2', 'evidence')" id="p2-tab-evidence" role="tab" aria-selected="false"
+                      class="px-3.5 sm:px-4 py-3 text-xs sm:text-sm font-mono font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 transition">
+                Evidence <span class="ml-1 text-[11px] px-1.5 py-0.5 rounded bg-slate-800 text-slate-300">4</span>
+              </button>
+            </div>
+
+            <!-- Project 02 Panels -->
+            <div id="p2-panel-why" role="tabpanel" class="text-slate-300 text-sm sm:text-[15px] leading-relaxed">
+              <p>
+                Team-built web application allowing customers to browse menu items, place orders, and post authenticated star ratings and reviews so the business can gather service feedback. By tying reviews to verified user accounts and validating inputs, the system protects feedback integrity against spam or invalid entries—giving staff and management reliable data to identify popular items and address service issues early.
+              </p>
+            </div>
+
+            <div id="p2-panel-how" role="tabpanel" class="hidden text-slate-300 text-sm sm:text-[15px] leading-relaxed">
+              <p>
+                I built the Customer Reviews module with server-side validation so logged-in users could submit star ratings and feedback reliably. Early on, I noticed users could enter a future visit date when submitting a review, so I researched custom validator patterns on Stack Overflow and implemented a server-side check to reject dates past today. Working in a four-person team, I also coordinated closely with teammates on user authentication and database schemas so our routes and models lined up without merge conflicts in Bitbucket. My team completed this project by merging all feature branches into our main repo, testing main components against a shared MySQL database, and delivering a working live demo of the full app.
+              </p>
+            </div>
+
+            <div id="p2-panel-evidence" role="tabpanel" class="hidden">
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <!-- Screenshot 1 -->
+                <button type="button"
+                        onclick="openLightbox('images/coffee-1.png', 'Coffee Shop Order Hub — Guest Access Control', 'Unauthenticated guests can read existing reviews while the submission form prompts users to log in first.')"
+                        class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
+                  <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
+                    <img src="images/coffee-1.png"
+                         alt="Guest Access Control"
+                         onerror="handleImgError(this, 'images/coffee-1.png', 'Guest Access Control')"
+                         class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+                    <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
+                      Click to enlarge
+                    </span>
+                  </div>
+                  <div class="p-3.5">
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Guest Access Control</p>
+                    <p class="text-xs text-slate-400 mt-1">Prompts unauthenticated guests to log in before posting reviews.</p>
+                  </div>
+                </button>
+
+                <!-- Screenshot 2 -->
+                <button type="button"
+                        onclick="openLightbox('images/coffee-2.png', 'Coffee Shop Order Hub — Authenticated Review Form', 'Logged-in review submission form displaying visit date selector, interactive 5-star rating, and feedback input.')"
+                        class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
+                  <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
+                    <img src="images/coffee-2.png"
+                         alt="Authenticated Review Form"
+                         onerror="handleImgError(this, 'images/coffee-2.png', 'Authenticated Review Form')"
+                         class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+                    <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
+                      Click to enlarge
+                    </span>
+                  </div>
+                  <div class="p-3.5">
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Authenticated Review Form</p>
+                    <p class="text-xs text-slate-400 mt-1">Unlocked review form for authenticated users with date and star inputs.</p>
+                  </div>
+                </button>
+
+                <!-- Screenshot 3 -->
+                <button type="button"
+                        onclick="openLightbox('images/coffee-3.png', 'Coffee Shop Order Hub — Validated Submission Input', 'Completed review entry validated against server-side future-date rules prior to database insertion.')"
+                        class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
+                  <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
+                    <img src="images/coffee-3.png"
+                         alt="Validated Submission Input"
+                         onerror="handleImgError(this, 'images/coffee-3.png', 'Validated Submission Input')"
+                         class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+                    <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
+                      Click to enlarge
+                    </span>
+                  </div>
+                  <div class="p-3.5">
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Validated Submission Input</p>
+                    <p class="text-xs text-slate-400 mt-1">Populated visit date, 5-star selection, and feedback comment ready to submit.</p>
+                  </div>
+                </button>
+
+                <!-- Screenshot 4 -->
+                <button type="button"
+                        onclick="openLightbox('images/coffee-4.png', 'Coffee Shop Order Hub — Confirmation & Live Database Update', 'Confirmation banner and newly saved review persisted via TypeORM into MySQL and rendered in Latest Reviews.')"
+                        class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
+                  <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
+                    <img src="images/coffee-4.png"
+                         alt="Confirmation & Live Database Update"
+                         onerror="handleImgError(this, 'images/coffee-4.png', 'Confirmation & Live Database Update')"
+                         class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+                    <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
+                      Click to enlarge
+                    </span>
+                  </div>
+                  <div class="p-3.5">
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Confirmation &amp; Live DB Update</p>
+                    <p class="text-xs text-slate-400 mt-1">Success confirmation and live MySQL review feed update.</p>
+                  </div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Technologies -->
+            <div class="mt-6 pt-5 border-t border-slate-800/80 flex flex-wrap items-center gap-2">
+              <span class="font-mono text-xs text-slate-400 mr-1">Technologies:</span>
+              <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/20 text-sky-300 font-mono text-xs">JavaScript</span>
+              <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/20 text-sky-300 font-mono text-xs">Node.js</span>
+              <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/20 text-sky-300 font-mono text-xs">Express.js</span>
+              <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/20 text-sky-300 font-mono text-xs">Handlebars</span>
+              <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/20 text-sky-300 font-mono text-xs">MySQL</span>
+              <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/20 text-sky-300 font-mono text-xs">TypeORM</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 03 -->
+        <article class="rounded-xl bg-slate-900/75 border border-slate-800 overflow-hidden">
+          <div class="p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-5">
+              <div>
+                <p class="font-mono text-xs uppercase tracking-wider text-sky-400 mb-1">Project 03 &bull; Software Application</p>
+                <h3 class="text-xl sm:text-2xl font-bold text-white">Hospitality Containers (Reusable Container Tracking System)</h3>
+              </div>
+
+              <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-emerald-500/10 border border-emerald-500/25 text-emerald-300 text-xs font-mono self-start sm:self-center">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                Ongoing &bull; Target Apr 2027
+              </span>
+            </div>
+
+            <!-- Project 03 Tabs -->
+            <div class="flex flex-wrap border-b border-slate-800 mb-5 gap-1 sm:gap-2" role="tablist">
+              <button type="button" onclick="switchTab('p3', 'why')" id="p3-tab-why" role="tab" aria-selected="true"
+                      class="px-3.5 sm:px-4 py-3 text-xs sm:text-sm font-mono font-semibold border-b-2 border-sky-400 text-sky-400 transition">
+                What &amp; Why It Matters
+              </button>
+              <button type="button" onclick="switchTab('p3', 'how')" id="p3-tab-how" role="tab" aria-selected="false"
+                      class="px-3.5 sm:px-4 py-3 text-xs sm:text-sm font-mono font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 transition">
+                Process &amp; Implementation
+              </button>
+              <button type="button" onclick="switchTab('p3', 'evidence')" id="p3-tab-evidence" role="tab" aria-selected="false"
+                      class="px-3.5 sm:px-4 py-3 text-xs sm:text-sm font-mono font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 transition">
+                Evidence <span class="ml-1 text-[11px] px-1.5 py-0.5 rounded bg-slate-800 text-slate-300">3</span>
+              </button>
+            </div>
+
+            <!-- Project 03 Panels -->
+            <div id="p3-panel-why" role="tabpanel" class="text-slate-300 text-sm sm:text-[15px] leading-relaxed">
+              <p>
+                Team-built software application developed for Saskatchewan Polytechnic's Hospitality Services department to implement tracking for their campus reusable food container program. It helps reduce lost containers and supports campus sustainability goals.
+              </p>
+            </div>
+
+            <div id="p3-panel-how" role="tabpanel" class="hidden text-slate-300 text-sm sm:text-[15px] leading-relaxed">
+              <p>
+                This project is still ongoing and is expected to be finished in April 2027. Our team collaborated directly with the client (Hospitality Services Manager) and split the application features into pairs. My partner and I were responsible for building the core functionality behind three main views: the Transactions page, where staff can review all borrowing activity; the Dashboard page, which tracks real-time counts of available, checked-out, overdue, and missing containers; and the Reports page, where staff can download monthly transaction summaries. Our remaining work focuses on polishing the UI styling before final deployment.
+              </p>
+            </div>
+
+            <div id="p3-panel-evidence" role="tabpanel" class="hidden">
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <!-- Screenshot 1 -->
+                <button type="button"
+                        onclick="openLightbox('images/hospitality-dashboard.png', 'Hospitality Containers — Staff Dashboard Overview', 'Real-time summary cards showing Active Checkouts, Overdue, Available, and Missing container counts from Supabase.')"
+                        class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
+                  <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
+                    <img src="images/hospitality-dashboard.png"
+                         alt="Staff Dashboard Overview"
+                         onerror="handleImgError(this, 'images/hospitality-dashboard.png', 'Staff Dashboard Overview')"
+                         class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+                    <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
+                      Click to enlarge
+                    </span>
+                  </div>
+                  <div class="p-3.5">
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Staff Dashboard Overview</p>
+                    <p class="text-xs text-slate-400 mt-1">Live metrics for Active Checkouts, Available, Overdue, and Missing units.</p>
+                  </div>
+                </button>
+
+                <!-- Screenshot 2 -->
+                <button type="button"
+                        onclick="openLightbox('images/hospitality-transactions.png', 'Hospitality Containers — Transactions Activity Log', 'Searchable and filterable check-in/check-out audit table tracking customer contact details, due dates, and container status.')"
+                        class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
+                  <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
+                    <img src="images/hospitality-transactions.png"
+                         alt="Transactions Activity Log"
+                         onerror="handleImgError(this, 'images/hospitality-transactions.png', 'Transactions Activity Log')"
+                         class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+                    <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
+                      Click to enlarge
+                    </span>
+                  </div>
+                  <div class="p-3.5">
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Transactions Activity Log</p>
+                    <p class="text-xs text-slate-400 mt-1">Filterable borrowing history with search, due dates, and status tags.</p>
+                  </div>
+                </button>
+
+                <!-- Screenshot 3 -->
+                <button type="button"
+                        onclick="openLightbox('images/hospitality-reports.png', 'Hospitality Containers — Monthly Reports & PDF Export', 'Monthly transaction summary view with month selector and one-click Export PDF reporting for Hospitality Services staff.')"
+                        class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
+                  <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
+                    <img src="images/hospitality-reports.png"
+                         alt="Monthly Reports & PDF Export"
+                         onerror="handleImgError(this, 'images/hospitality-reports.png', 'Monthly Reports & PDF Export')"
+                         class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+                    <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
+                      Click to enlarge
+                    </span>
+                  </div>
+                  <div class="p-3.5">
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Monthly Reports &amp; PDF Export</p>
+                    <p class="text-xs text-slate-400 mt-1">Monthly totals breakdown with month picker and PDF export action.</p>
+                  </div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Technologies -->
+            <div class="mt-6 pt-5 border-t border-slate-800/80 flex flex-wrap items-center gap-2">
+              <span class="font-mono text-xs text-slate-400 mr-1">Technologies:</span>
+              <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/20 text-sky-300 font-mono text-xs">JavaScript</span>
+              <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/20 text-sky-300 font-mono text-xs">TypeScript</span>
+              <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/20 text-sky-300 font-mono text-xs">Next.js</span>
+              <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/20 text-sky-300 font-mono text-xs">React</span>
+              <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/20 text-sky-300 font-mono text-xs">Supabase</span>
+              <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/20 text-sky-300 font-mono text-xs">Ant Design</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 05 // GET IN TOUCH -->
+    <section id="contact" class="py-20">
+      <h2 class="font-mono text-2xl sm:text-3xl font-bold tracking-tight text-white mb-6">
+        <span class="text-sky-400">05 //</span> GET IN TOUCH
+      </h2>
+
+      <div class="rounded-xl bg-slate-900/75 border border-slate-800 p-6 sm:p-8 max-w-2xl">
+        <h3 class="text-xl font-bold text-white mb-2">Let's Connect</h3>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+          Whether you're hiring for entry-level IT and systems roles, or just looking to connect over tech, feel free to contact me via email.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="mailto:ron.sarceno@gmail.com"
+             class="inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm transition">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+            ron.sarceno@gmail.com
+          </a>
+
+          <a href="https://github.com/hodgybeats?tab=repositories" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 font-semibold text-sm transition">
+            <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+            </svg>
+            GitHub Repositories
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 py-8 text-center text-xs font-mono text-slate-500">
+    &copy; 2026 Ron Sarceno &bull; Built in Saskatoon, SK
+  </footer>
+
+  <!-- Full-Screen Lightbox Modal for Project Evidence -->
+  <div id="evidence-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title"
+       class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/90 backdrop-blur-sm p-4 sm:p-6">
+    <div class="relative w-full max-w-4xl rounded-xl bg-slate-900 border border-slate-700 shadow-2xl overflow-hidden">
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between gap-4 px-5 py-4 border-b border-slate-800">
+        <div>
+          <h3 id="lightbox-title" class="font-mono text-sm sm:text-base font-bold text-white"></h3>
+          <p id="lightbox-caption" class="text-xs sm:text-sm text-slate-400 mt-0.5"></p>
+        </div>
+        <button type="button" onclick="closeLightbox()" aria-label="Close Preview"
+                class="p-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Modal Image Container -->
+      <div class="bg-[#060911] flex items-center justify-center max-h-[75vh] overflow-auto p-3 sm:p-5">
+        <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[68vh] rounded-lg border border-slate-800 object-contain" />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Mobile navigation toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+    });
+
+    // Close mobile menu when clicking a link
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Project card 3-tab switcher (What & Why It Matters | Process & Implementation | Evidence)
+    function switchTab(projectId, activeTab) {
+      const tabs = ['why', 'how', 'evidence'];
+
+      tabs.forEach((tab) => {
+        const btn = document.getElementById(`${projectId}-tab-${tab}`);
+        const panel = document.getElementById(`${projectId}-panel-${tab}`);
+        const isSelected = tab === activeTab;
+
+        if (isSelected) {
+          panel.classList.remove('hidden');
+          btn.classList.add('border-sky-400', 'text-sky-400');
+          btn.classList.remove('border-transparent', 'text-slate-400');
+          btn.setAttribute('aria-selected', 'true');
+        } else {
+          panel.classList.add('hidden');
+          btn.classList.remove('border-sky-400', 'text-sky-400');
+          btn.classList.add('border-transparent', 'text-slate-400');
+          btn.setAttribute('aria-selected', 'false');
+        }
+      });
+    }
+
+    // Fallback placeholder generator when local /images/*.png files are not present in preview
+    function buildFallbackSvg(filePath, label) {
+      const safeFile = filePath.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const safeLabel = label.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+          <rect width="800" height="450" fill="#0f172a"/>
+          <rect x="20" y="20" width="760" height="410" rx="12" fill="none" stroke="#1e293b" stroke-width="2" stroke-dasharray="8 6"/>
+          <text x="400" y="200" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="20" font-weight="bold">${safeFile}</text>
+          <text x="400" y="240" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="16">${safeLabel}</text>
+          <text x="400" y="275" text-anchor="middle" fill="#64748b" font-family="monospace" font-size="13">Upload to your GitHub repo /images folder to display live screenshot</text>
+        </svg>
+      `.trim();
+      return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    function handleImgError(imgEl, filePath, label) {
+      imgEl.onerror = null;
+      imgEl.src = buildFallbackSvg(filePath, label);
+    }
+
+    // Lightbox modal controls
+    const lightbox = document.getElementById('evidence-lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxTitle = document.getElementById('lightbox-title');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+
+    function openLightbox(src, title, caption) {
+      lightboxTitle.textContent = title;
+      lightboxCaption.textContent = caption;
+      lightboxImg.onerror = function () {
+        lightboxImg.onerror = null;
+        lightboxImg.src = buildFallbackSvg(src, title);
+      };
+      lightboxImg.src = src;
+      lightboxImg.alt = title;
+      lightbox.classList.remove('hidden');
+      lightbox.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Close lightbox on backdrop click or Escape key
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) {
+        closeLightbox();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) {
+        closeLightbox();
+      }
+    });
+  </script>
+</body>
+</html>
