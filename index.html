@@ -158,78 +158,90 @@
         <span class="text-sky-400">02 //</span> SKILLS
       </h2>
 
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-        <!-- Technical Skills Card -->
-        <div class="rounded-xl bg-slate-900/75 border border-slate-800 p-6 sm:p-7">
-          <div class="flex items-center gap-3 pb-4 mb-6 border-b border-slate-800">
-            <span class="w-3 h-3 rounded-full bg-sky-400 shrink-0"></span>
-            <h3 class="font-mono text-base font-bold uppercase tracking-wider text-white">Technical Skills</h3>
-          </div>
+      <!-- Single Skills Card with Interactive Tabs -->
+      <div class="rounded-xl bg-slate-900/75 border border-slate-800 p-6 sm:p-8">
+        <!-- Skills Tablist -->
+        <div class="flex flex-wrap border-b border-slate-800 mb-6 gap-2" role="tablist" aria-label="Skills Categories">
+          <button type="button" onclick="switchSkillTab('technical')" id="skills-tab-technical" role="tab" aria-selected="true"
+                  class="inline-flex items-center gap-2 px-4 py-3 text-xs sm:text-sm font-mono font-semibold border-b-2 border-sky-400 text-sky-400 transition">
+            <span class="w-2 h-2 rounded-full bg-sky-400"></span>
+            Technical Skills
+          </button>
+          <button type="button" onclick="switchSkillTab('professional')" id="skills-tab-professional" role="tab" aria-selected="false"
+                  class="inline-flex items-center gap-2 px-4 py-3 text-xs sm:text-sm font-mono font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 transition">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            Professional Skills
+          </button>
+        </div>
 
-          <ul class="space-y-6 text-sm text-slate-300 leading-relaxed">
-            <li class="border-l-2 border-sky-500/40 pl-4">
-              <p class="font-semibold text-white mb-1">Windows Server &amp; Active Directory</p>
+        <!-- Tab 1: Technical Skills Panel -->
+        <div id="skills-panel-technical" role="tabpanel">
+          <ul class="space-y-4 text-sm sm:text-[15px] text-slate-300 leading-relaxed">
+            <li class="flex items-start gap-3">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
               <p>
-                Configured domain controllers, Group Policy, DNS, and DHCP scopes in lab environments to centralize user authentication and automate IP allocation.
+                <strong class="text-white">IT Troubleshooting</strong> &ndash; Diagnose and resolve hardware, software, operating system, and networking issues using systematic root cause isolation including live modem and router diagnostics at Rogers to restore user connectivity quickly.
               </p>
             </li>
 
-            <li class="border-l-2 border-sky-500/40 pl-4">
-              <p class="font-semibold text-white mb-1">Network &amp; Hardware Diagnostics</p>
+            <li class="flex items-start gap-3">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
               <p>
-                Isolated residential modem, router, and Wi-Fi connectivity bottlenecks on live Rogers support calls using structured testing to restore reliable service.
+                <strong class="text-white">Systems &amp; Networking</strong> &ndash; Configure and manage Windows Server, Active Directory, DNS/DHCP, and network devices in lab environments to maintain reliable, secure system performance.
               </p>
             </li>
 
-            <li class="border-l-2 border-sky-500/40 pl-4">
-              <p class="font-semibold text-white mb-1">Full-Stack Web &amp; Mobile Development</p>
+            <li class="flex items-start gap-3">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
               <p>
-                Built responsive web modules and native Android apps using Java, JavaScript/TypeScript, Node.js/Express, Next.js/React, and Android Studio to deliver clean, user-ready workflows.
+                <strong class="text-white">Web Development</strong> &ndash; Develop web applications using JavaScript, TypeScript, HTML, CSS, React, and Next.js, integrating MySQL and Supabase backend databases to streamline tracking and ordering workflows for client projects.
               </p>
             </li>
 
-            <li class="border-l-2 border-sky-500/40 pl-4">
-              <p class="font-semibold text-white mb-1">Relational Databases &amp; ORMs</p>
+            <li class="flex items-start gap-3">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
               <p>
-                Designed normalized schemas, server-side validation, and CRUD queries in MySQL, SQLite, Supabase/PostgreSQL, and TypeORM to preserve data integrity.
+                <strong class="text-white">Technology Adaptability</strong> &ndash; Quickly learn and apply new technologies, software, and IT systems such as Android Studio, TypeORM, and Supabase to deliver working solutions for technical projects and workplace requirements.
               </p>
             </li>
           </ul>
         </div>
 
-        <!-- Professional Skills Card -->
-        <div class="rounded-xl bg-slate-900/75 border border-slate-800 p-6 sm:p-7">
-          <div class="flex items-center gap-3 pb-4 mb-6 border-b border-slate-800">
-            <span class="w-3 h-3 rounded-full bg-emerald-400 shrink-0"></span>
-            <h3 class="font-mono text-base font-bold uppercase tracking-wider text-white">Professional Skills</h3>
-          </div>
-
-          <ul class="space-y-6 text-sm text-slate-300 leading-relaxed">
-            <li class="border-l-2 border-emerald-500/40 pl-4">
-              <p class="font-semibold text-white mb-1">Systematic Troubleshooting</p>
+        <!-- Tab 2: Professional Skills Panel -->
+        <div id="skills-panel-professional" role="tabpanel" class="hidden">
+          <ul class="space-y-4 text-sm sm:text-[15px] text-slate-300 leading-relaxed">
+            <li class="flex items-start gap-3">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
               <p>
-                Broke down complex network drops, timestamp notification bugs, and future-date form edge cases into reproducible steps to resolve issues permanently.
+                <strong class="text-white">Problem-Solving</strong> &ndash; Analyze complex technical issues, identify practical solutions, and resolve problems efficiently, including debugging Android <code class="font-mono text-xs text-emerald-300">AlarmManager</code> timestamp logic so class notifications fired reliably on time.
               </p>
             </li>
 
-            <li class="border-l-2 border-emerald-500/40 pl-4">
-              <p class="font-semibold text-white mb-1">Technical Communication</p>
+            <li class="flex items-start gap-3">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
               <p>
-                Translated diagnostic steps and system workflows into clear, jargon-free guidance for non-technical customers and campus staff.
+                <strong class="text-white">Technical Communication</strong> &ndash; Explain technical information clearly and professionally to both technical teammates and non-technical customers, turning complex diagnostics into step-by-step guidance that reduces user frustration.
               </p>
             </li>
 
-            <li class="border-l-2 border-emerald-500/40 pl-4">
-              <p class="font-semibold text-white mb-1">Client &amp; Team Collaboration</p>
+            <li class="flex items-start gap-3">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
               <p>
-                Partnered directly with Saskatchewan Polytechnic's Hospitality Services Manager to align application features with operational needs, and coordinated team branches in Bitbucket to deliver conflict-free releases.
+                <strong class="text-white">Team Collaboration</strong> &ndash; Work effectively with team members in Bitbucket and GitHub to align database schemas, troubleshoot technical issues, and complete multi-module IT projects without merge conflicts.
               </p>
             </li>
 
-            <li class="border-l-2 border-emerald-500/40 pl-4">
-              <p class="font-semibold text-white mb-1">Technical Documentation &amp; Testing</p>
+            <li class="flex items-start gap-3">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
               <p>
-                Authored end-to-end walkthrough guides and verified application components prior to deployment.
+                <strong class="text-white">Time Management</strong> &ndash; Prioritize multiple support tasks and project deadlines simultaneously, meeting deadlines while maintaining accuracy and attention to detail.
+              </p>
+            </li>
+
+            <li class="flex items-start gap-3">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
+              <p>
+                <strong class="text-white">Strong Work Ethic</strong> &ndash; Demonstrate reliability, accountability, and commitment to completing live support calls, system configurations, and client deliverables accurately.
               </p>
             </li>
           </ul>
@@ -261,7 +273,7 @@
             </div>
           </div>
           <p class="text-slate-300 text-sm leading-relaxed">
-            Diagnosed residential modem, router, Wi-Fi, and network connectivity issues on live customer calls, isolating root causes step by step and guiding users through clear, plain-language resolutions.
+            Diagnosed residential modem, router, Wi-Fi, and network connectivity issues on live customer calls, isolating root causes step by step and guiding users through clear, plain language resolutions.
           </p>
         </div>
 
@@ -282,7 +294,7 @@
             </div>
           </div>
           <p class="text-slate-300 text-sm leading-relaxed">
-            Hands-on training in Windows Server administration, Active Directory, DNS/DHCP, network infrastructure, relational databases, and full-stack software development.
+            Hands on training in Windows Server administration, Active Directory, DNS/DHCP, network infrastructure, relational databases, and full-stack software development.
           </p>
         </div>
       </div>
@@ -339,7 +351,7 @@
 
             <div id="p1-panel-how" role="tabpanel" class="hidden text-slate-300 text-sm sm:text-[15px] leading-relaxed">
               <p>
-                I structured an SQLite course table with full add, edit, and delete buttons, paired with a weekday filter dropdown and a RecyclerView populated with CardView layouts. This was the first time I used AlarmManager, and I was having trouble getting it to work at first because the notification would not go off at the exact time. I managed to resolve the issue by double-checking my trigger timestamp math and verifying the alarm and notification settings on the emulator so the alert fired ten minutes before a class starts. I completed this project by testing all components in the app (add, edit, delete, AlarmManager) to make sure they worked as they should, and added final project documentation to show how everything functioned.
+                I structured an SQLite course table with full add, edit, and delete buttons, paired with a weekday filter dropdown and a RecyclerView populated with CardView layouts. This was the first time I used AlarmManager, and I was having trouble getting it to work at first because the notification would not go off at the exact time. I managed to resolve the issue by double checking my trigger timestamp math and verifying the alarm and notification settings on the emulator so the alert fired ten minutes before a class starts. I completed this project by testing all components in the app (add, edit, delete, AlarmManager) to make sure they worked as they should, and added final project documentation to show how everything functioned.
               </p>
             </div>
 
@@ -347,57 +359,57 @@
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <!-- Screenshot 1 -->
                 <button type="button"
-                        onclick="openLightbox('images/sched%20manager-1.png', 'Class Schedule Manager — Main Screen & Add Course Flow', 'Main weekday filter dropdown and Add Course form with time-picker controls.')"
+                        onclick="openLightbox('images/sched%20manager-1.png', 'Class Schedule Manager — Main Screen & Adding a Course', 'Main weekday filter dropdown and Add Course form with time-picker controls.')"
                         class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
                   <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
                     <img src="images/sched%20manager-1.png"
-                         alt="Main Screen & Add Course Flow"
-                         onerror="handleImgError(this, 'images/sched%20manager-1.png', 'Main Screen & Add Course Flow')"
+                         alt="Main Screen & Adding a Course"
+                         onerror="handleImgError(this, 'images/sched%20manager-1.png', 'Main Screen & Adding a Course')"
                          class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
                     <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
                       Click to enlarge
                     </span>
                   </div>
                   <div class="p-3.5">
-                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Main Screen &amp; Add Course Flow</p>
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Main Screen &amp; Adding a Course</p>
                     <p class="text-xs text-slate-400 mt-1">Weekday filter dropdown and Add Course form with time pickers.</p>
                   </div>
                 </button>
 
                 <!-- Screenshot 2 -->
                 <button type="button"
-                        onclick="openLightbox('images/sched%20manager-2.png', 'Class Schedule Manager — Editing & Deleting Courses', 'Updating stored SQLite course records and removing entries from the RecyclerView list.')"
+                        onclick="openLightbox('images/sched%20manager-2.png', 'Class Schedule Manager — Editing & Deleting a Course', 'Updating stored SQLite course records and removing entries from the RecyclerView list.')"
                         class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
                   <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
                     <img src="images/sched%20manager-2.png"
-                         alt="Editing & Deleting Courses"
-                         onerror="handleImgError(this, 'images/sched%20manager-2.png', 'Editing & Deleting Courses')"
+                         alt="Editing & Deleting a Course"
+                         onerror="handleImgError(this, 'images/sched%20manager-2.png', 'Editing & Deleting a Course')"
                          class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
                     <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
                       Click to enlarge
                     </span>
                   </div>
                   <div class="p-3.5">
-                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Editing &amp; Deleting Courses</p>
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Editing &amp; Deleting a Course</p>
                     <p class="text-xs text-slate-400 mt-1">Modifying existing SQLite course records and deleting entries cleanly.</p>
                   </div>
                 </button>
 
                 <!-- Screenshot 3 -->
                 <button type="button"
-                        onclick="openLightbox('images/sched%20manager-3.png', 'Class Schedule Manager — Status Color Coding & 10-Minute Notifications', 'Color-coded status cards (Red finished, Green active, Blue upcoming) and AlarmManager notification firing 10 minutes before class.')"
+                        onclick="openLightbox('images/sched%20manager-3.png', 'Class Schedule Manager — Course Status Colors & 10-Minute Notifications', 'Color-coded status cards (Red finished, Green active, Blue upcoming) and AlarmManager notification firing 10 minutes before class.')"
                         class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
                   <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
                     <img src="images/sched%20manager-3.png"
-                         alt="Status Color Coding & 10-Minute Notifications"
-                         onerror="handleImgError(this, 'images/sched%20manager-3.png', 'Status Color Coding & 10-Minute Notifications')"
+                         alt="Course Status Colors & 10-Minute Notifications"
+                         onerror="handleImgError(this, 'images/sched%20manager-3.png', 'Course Status Colors & 10-Minute Notifications')"
                          class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
                     <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
                       Click to enlarge
                     </span>
                   </div>
                   <div class="p-3.5">
-                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Status Color Coding &amp; 10-Minute Notifications</p>
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Course Status Colors &amp; 10-Minute Notifications</p>
                     <p class="text-xs text-slate-400 mt-1">Color-coded course cards and 10-minute pre-class notification banner.</p>
                   </div>
                 </button>
@@ -451,13 +463,13 @@
             <!-- Project 02 Panels -->
             <div id="p2-panel-why" role="tabpanel" class="text-slate-300 text-sm sm:text-[15px] leading-relaxed">
               <p>
-                Team-built web application allowing customers to browse menu items, place orders, and post authenticated star ratings and reviews so the business can gather verified service feedback.
+                Team-built web application allowing customers to browse menu items, place orders, and post authenticated star ratings and reviews so the business can gather service feedback. Instead of relying on social media reviews, a small coffe shop gets a centralized, self-service reviews hub to track customers satisfaction, and build trust with repeat visitors.
               </p>
             </div>
 
             <div id="p2-panel-how" role="tabpanel" class="hidden text-slate-300 text-sm sm:text-[15px] leading-relaxed">
               <p>
-                I built the Customer Reviews module with server-side validation so logged-in users could submit star ratings and feedback reliably. Early on, I noticed users could enter a future visit date when submitting a review, so I researched custom validator patterns on Stack Overflow and implemented a server-side check to reject dates past today. Working in a four-person team, I also coordinated closely with teammates on user authentication and database schemas so our routes and models lined up without merge conflicts in Bitbucket. My team completed this project by merging all feature branches into our main repo, testing main components against a shared MySQL database, and delivering a working live demo of the full app.
+                I built the Customer Reviews module with server-side validation so logged in users could submit star ratings and feedback reliably. Early on, I noticed users could enter a future visit date when submitting a review, so I researched custom validator patterns on Stack Overflow and implemented a server-side check to reject dates past today. Working in a four-person team, I also coordinated closely with teammates on user authentication and database schemas so our routes and models lined up without merge conflicts in Bitbucket. My team completed this project by merging all feature branches into our main repo, testing main components against a shared MySQL database, and delivering a working live demo of the full app.
               </p>
             </div>
 
@@ -465,19 +477,19 @@
               <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                 <!-- Screenshot 1 -->
                 <button type="button"
-                        onclick="openLightbox('images/1.png', 'Coffee Shop Order Hub — Customer Reviews Feed — Guest View', 'Unauthenticated guests can read existing reviews while the submission form prompts users to log in first.')"
+                        onclick="openLightbox('images/1.png', 'Coffee Shop Order Hub — Guest View & Latest Reviews', 'Unauthenticated guests can read existing reviews while the submission form prompts users to log in first.')"
                         class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
                   <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
                     <img src="images/1.png"
-                         alt="Customer Reviews Feed — Guest View"
-                         onerror="handleImgError(this, 'images/1.png', 'Customer Reviews Feed — Guest View')"
+                         alt="Guest View & Latest Reviews"
+                         onerror="handleImgError(this, 'images/1.png', 'Guest View & Latest Reviews')"
                          class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
                     <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
                       Click to enlarge
                     </span>
                   </div>
                   <div class="p-3.5">
-                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Customer Reviews Feed &mdash; Guest View</p>
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Guest View &amp; Latest Reviews</p>
                     <p class="text-xs text-slate-400 mt-1">Prompts unauthenticated guests to log in before posting reviews.</p>
                   </div>
                 </button>
@@ -522,19 +534,19 @@
 
                 <!-- Screenshot 4 -->
                 <button type="button"
-                        onclick="openLightbox('images/4.png', 'Coffee Shop Order Hub — Submitted Review Confirmation', 'Confirmation banner and newly saved review persisted via TypeORM into MySQL and rendered in Latest Reviews.')"
+                        onclick="openLightbox('images/4.png', 'Coffee Shop Order Hub — Submission Confirmation & Live Feed', 'Confirmation banner and newly saved review persisted via TypeORM into MySQL and rendered in Latest Reviews.')"
                         class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
                   <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
                     <img src="images/4.png"
-                         alt="Submitted Review Confirmation"
-                         onerror="handleImgError(this, 'images/4.png', 'Submitted Review Confirmation')"
+                         alt="Submission Confirmation & Live Feed"
+                         onerror="handleImgError(this, 'images/4.png', 'Submission Confirmation & Live Feed')"
                          class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
                     <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
                       Click to enlarge
                     </span>
                   </div>
                   <div class="p-3.5">
-                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Submitted Review Confirmation</p>
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Submission Confirmation &amp; Live Feed</p>
                     <p class="text-xs text-slate-400 mt-1">Success confirmation and live MySQL review feed update.</p>
                   </div>
                 </button>
@@ -594,7 +606,7 @@
 
             <div id="p3-panel-how" role="tabpanel" class="hidden text-slate-300 text-sm sm:text-[15px] leading-relaxed">
               <p>
-                This project is still ongoing and is expected to be finished in April 2027. Our team collaborated directly with the client (Hospitality Services Manager) and split the application features into pairs. My partner and I were responsible for building the core functionality behind three main views: the Transactions page, where staff can review all borrowing activity; the Dashboard page, which tracks real-time counts of available, checked-out, overdue, and missing containers; and the Reports page, where staff can download monthly transaction summaries. Our remaining work focuses on polishing the UI styling before final deployment.
+                This project is still ongoing and is expected to be completed in April 2027. Our team collaborated directly with the client (Hospitality Services Manager) and split the application features into pairs. My partner and I were responsible for building the core functionality behind three main views: the Transactions page, where staff can review all borrowing activity; the Dashboard page, which tracks real-time counts of available, checked-out, overdue, and missing containers; and the Reports page, where staff can download monthly transaction summaries. Our remaining work focuses on polishing the UI styling before final deployment.
               </p>
             </div>
 
@@ -602,38 +614,38 @@
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <!-- Screenshot 1 -->
                 <button type="button"
-                        onclick="openLightbox('images/dashboard.png', 'Hospitality Containers — Inventory Status Dashboard', 'Real-time summary cards showing Active Checkouts, Overdue, Available, and Missing container counts from Supabase.')"
+                        onclick="openLightbox('images/dashboard.png', 'Hospitality Containers — Real-Time Container Dashboard', 'Real-time summary cards showing Active Checkouts, Overdue, Available, and Missing container counts from Supabase.')"
                         class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
                   <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
                     <img src="images/dashboard.png"
-                         alt="Inventory Status Dashboard"
-                         onerror="handleImgError(this, 'images/dashboard.png', 'Inventory Status Dashboard')"
+                         alt="Real-Time Container Dashboard"
+                         onerror="handleImgError(this, 'images/dashboard.png', 'Real-Time Container Dashboard')"
                          class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
                     <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
                       Click to enlarge
                     </span>
                   </div>
                   <div class="p-3.5">
-                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Inventory Status Dashboard</p>
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Real-Time Container Dashboard</p>
                     <p class="text-xs text-slate-400 mt-1">Live metrics for Active Checkouts, Available, Overdue, and Missing units.</p>
                   </div>
                 </button>
 
                 <!-- Screenshot 2 -->
                 <button type="button"
-                        onclick="openLightbox('images/transactions.png', 'Hospitality Containers — Container Transactions Log', 'Searchable and filterable check-in/check-out audit table tracking customer contact details, due dates, and container status.')"
+                        onclick="openLightbox('images/transactions.png', 'Hospitality Containers — Borrowing & Return Transactions', 'Searchable and filterable check-in/check-out audit table tracking customer contact details, due dates, and container status.')"
                         class="group text-left rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-500/50 overflow-hidden transition focus:outline-none focus:ring-2 focus:ring-sky-400">
                   <div class="aspect-video w-full bg-slate-900 overflow-hidden relative">
                     <img src="images/transactions.png"
-                         alt="Container Transactions Log"
-                         onerror="handleImgError(this, 'images/transactions.png', 'Container Transactions Log')"
+                         alt="Borrowing & Return Transactions"
+                         onerror="handleImgError(this, 'images/transactions.png', 'Borrowing & Return Transactions')"
                          class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
                     <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-950/85 border border-slate-700/80 font-mono text-[10px] text-sky-300">
                       Click to enlarge
                     </span>
                   </div>
                   <div class="p-3.5">
-                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Container Transactions Log</p>
+                    <p class="font-mono text-xs font-semibold text-white group-hover:text-sky-400 transition">Borrowing &amp; Return Transactions</p>
                     <p class="text-xs text-slate-400 mt-1">Filterable borrowing history with search, due dates, and status tags.</p>
                   </div>
                 </button>
@@ -756,6 +768,29 @@
         mobileMenuBtn.setAttribute('aria-expanded', 'false');
       });
     });
+
+    // Skills section 2-tab switcher (Technical Skills | Professional Skills)
+    function switchSkillTab(activeTab) {
+      const tabs = ['technical', 'professional'];
+
+      tabs.forEach((tab) => {
+        const btn = document.getElementById(`skills-tab-${tab}`);
+        const panel = document.getElementById(`skills-panel-${tab}`);
+        const isSelected = tab === activeTab;
+
+        if (isSelected) {
+          panel.classList.remove('hidden');
+          btn.classList.add('border-sky-400', 'text-sky-400');
+          btn.classList.remove('border-transparent', 'text-slate-400');
+          btn.setAttribute('aria-selected', 'true');
+        } else {
+          panel.classList.add('hidden');
+          btn.classList.remove('border-sky-400', 'text-sky-400');
+          btn.classList.add('border-transparent', 'text-slate-400');
+          btn.setAttribute('aria-selected', 'false');
+        }
+      });
+    }
 
     // Project card 3-tab switcher (What & Why It Matters | Process & Implementation | Evidence)
     function switchTab(projectId, activeTab) {
